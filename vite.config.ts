@@ -11,9 +11,6 @@ export default defineConfig({
     //
     router({
       dts: './src/router/auto-routes.d.ts',
-      experimental: {
-        paramParsers: {},
-      },
     }),
     vue(),
     vueDevTools(),
